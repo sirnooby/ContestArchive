@@ -1,4 +1,4 @@
-# SolutionArchive
+# ContestArchive
 This repository contains my solutions for various programming questions from various sites.
 
 It contains primarily questions from programming competitions like the CCC or CCO.

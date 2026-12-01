@@ -1,4 +1,4 @@
-#COCI C2 P1: Go - 2016 (SirNooby)
+#COCI Contest 2 P1: Go - 2016 (SirNooby)
 species = int(input())
 
 total = 0

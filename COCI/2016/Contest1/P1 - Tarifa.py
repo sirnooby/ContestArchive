@@ -1,4 +1,4 @@
-#COCI C1 P1: Tarifa - 2016 (SirNooby)
+#COCI Contest 1 P1: Tarifa - 2016 (SirNooby)
 megabytes = int(input())
 months = int(input())
 
